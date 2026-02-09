@@ -1,7 +1,4 @@
 
-  # Online Quiz System UI Design
-
-  This is a code bundle for Online Quiz System UI Design. The original project is available at https://www.figma.com/design/8qP1rXnqEYwqIDYHTUgsjM/Online-Quiz-System-UI-Design.
 
   ## Running the code
 
